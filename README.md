@@ -70,3 +70,7 @@ Built with [MiniScript](https://miniscript.org/), [Soda](https://github.com/JoeS
 Game by Omar Motion. OpenAI Codex assisted with design, code, writing, testing and review. The tram, city and dock models and sound samples come from Kenney's CC0 packs. Guus Vermeulen and Tony Schaer are also credited on Train Kit. The renders use those models in Blender. The fonts are Nunito and Lilita One.
 
 Omar Motion's code is under [MIT](LICENSE). Original scene composition and arrangement are under [CC BY 4.0](LICENSE-CC-BY-4.0). Credit **Omar Motion, Last Tram Loop**, link to [this project](https://github.com/OmarElsiry/last-tram-loop) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and note changes. The underlying models and sounds remain CC0. Fonts and software keep their own licenses. See [third-party notices](THIRD_PARTY_NOTICES.md) and [pack credits](packs/README.md).
+
+## Watch a shift
+
+[Download the 36-second gameplay clip](https://raw.githubusercontent.com/OmarElsiry/last-tram-loop/main/docs/LastTramLoop-gameplay.mp4). It shows the two branches of shift 2, the three trams in shift 8 and the final bridge on shift 12. A browser stepped through the release at 30 frames per second for capture. The edit skips menus and some route setup. The audio uses the game's Kenney samples aligned to their cue times, with the mix level adjusted. The clip uses the same credits and media terms as the game.
